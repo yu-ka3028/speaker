@@ -1,0 +1,108 @@
+/* @theme dotart */
+
+@import 'default';
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&display=swap');
+
+:root {
+  --color-bg: #1a1a1a;
+  --color-bg-dot: #242424;
+  --color-green: #5a7a2a;
+  --color-green-neon: #8fbc45;
+  --color-green-dim: #3d5a1e;
+  --color-white: #e8e8e8;
+  --color-muted: #aaaaaa;
+}
+
+section {
+  background-color: var(--color-bg);
+  background-image: radial-gradient(circle, var(--color-bg-dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--color-white);
+  font-family: 'Noto Sans JP', 'Courier New', Courier, monospace;
+  padding: 60px;
+}
+
+h1 {
+  color: var(--color-white);
+  font-size: 2em;
+  font-weight: 500;
+  text-shadow: 0 0 2px #fff, 0 0 6px var(--color-green-neon), 0 0 14px var(--color-green);
+  border-bottom: 1px solid #1f7a4a;
+  padding-bottom: 12px;
+}
+
+h2 {
+  color: var(--color-white);
+  font-size: 1.4em;
+  font-weight: 500;
+  text-shadow: 0 0 2px #fff, 0 0 5px var(--color-green-neon), 0 0 12px var(--color-green);
+  border-left: 3px solid #1f7a4a;
+  padding-left: 12px;
+}
+
+p, li {
+  color: var(--color-white);
+  line-height: 1.8;
+}
+
+strong {
+  color: var(--color-green-neon);
+  text-shadow: 0 0 6px var(--color-green);
+}
+
+code {
+  background: #2c2c2c;
+  color: var(--color-white);
+  border: 1px solid var(--color-green-dim);
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+pre {
+  background: #2c2c2c !important;
+  border: 1px solid var(--color-green-dim);
+  border-radius: 4px;
+}
+
+pre code,
+pre code span {
+  background: transparent;
+  border: none;
+  color: var(--color-white) !important;
+}
+
+pre code .hljs-comment {
+  color: var(--color-green-neon) !important;
+  text-shadow: 0 0 4px var(--color-green);
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th {
+  background: #222;
+  color: var(--color-green);
+  border: 1px solid var(--color-green-dim);
+  padding: 8px 12px;
+}
+
+td {
+  background: #222;
+  border: 1px solid #333;
+  padding: 8px 12px;
+  color: var(--color-white);
+}
+
+blockquote {
+  border-left: 4px solid var(--color-green-dim);
+  color: var(--color-muted);
+  padding-left: 16px;
+  margin-left: 0;
+}
+
+section::after {
+  color: var(--color-muted);
+  font-size: 0.8em;
+}
