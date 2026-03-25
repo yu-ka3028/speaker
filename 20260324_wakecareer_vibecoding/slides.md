@@ -2,6 +2,7 @@
 marp: true
 theme: dotart
 paginate: true
+image: https://yu-ka3028.github.io/speaker/20260324_wakecareer_vibecoding/thumbnail.png
 ---
 
 # AIを追い風にする挑戦
